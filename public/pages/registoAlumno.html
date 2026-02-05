@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+     <!-- CSS propio -->
+  <link rel="stylesheet" href="../styles/index.css">
+</head>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+
+    <!-- Logo centrado (no clickeable) -->
+    <div class="mx-auto">
+      <img src="img/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav">
+        <!--<li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>-->
+        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Oferta Académica</a></li>
+        <li class="nav-item"><a class="nav-link" href="../pages/registoAlumno.html">Inicio Estudiante</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!--AQUI TERMINA EL HEADER-->
+<body class="bg-light">
+
+<!-- Contenedor centrado -->
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+
+    <!-- Card -->
+    <div class="card shadow p-4" style="width: 360px;">
+
+        <!-- Título -->
+        <h4 class="text-center mb-4">Iniciar Sesión</h4>
+
+        <!-- Input Nombre -->
+        <div class="mb-3">
+            <label class="form-label">Nombre del estudiante</label>
+            <input type="text" id="nombreEstudiante" class="form-control">
+        </div>
+
+        <!-- Input Correo -->
+        <div class="mb-3">
+            <label class="form-label">Correo electrónico</label>
+            <input type="text" id="correoElectronico" class="form-control">
+        </div>
+
+        <!-- Input Password -->
+        <div class="mb-3">
+            <label class="form-label">Contraseña</label>
+            <input type="text" id="Password" class="form-control">
+        </div>
+
+        <!-- Botón -->
+        <div class="d-grid mt-4">
+            <button id="btnEnviarEstudiante" class="btn btn-primary">
+                Enviar
+            </button>
+        </div>
+
+       <div class="d-grid mt-4">
+            <a href="home.html" class="btn btn-dark">
+                Ya tienes una cuenta ?
+            </a>
+        </div>
+
+
+    </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>Escuela Ejemplo</h5>
+        <p>Educación con valores y calidad.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Contacto</h5>
+        <p>Email: info@escuela.com</p>
+        <p>Tel: +506 0000-0000</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Redes Sociales</h5>
+        <p>Facebook | Instagram | WhatsApp</p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-3">
+      <small>&copy; 2026 Escuela Ejemplo</small>
+    </div>
+  </div>
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module" src="../js/registroAlumno.js"></script> 
+</body>
+</html>
